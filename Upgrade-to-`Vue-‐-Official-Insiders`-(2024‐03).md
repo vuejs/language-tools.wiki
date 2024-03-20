@@ -2,7 +2,7 @@ Hello👋, I'm the author of Vue language tools and Volar.js. I have been workin
 
 The extensions and tools we develop are open source and completely free. This means that our work is sustained by the support of the community. Currently, our funding can only sustain me working full-time until October. Due to family and financial pressures, if we cannot obtain sufficient funding support, I will need to find a full-time job and temporarily leave OSS.
 
-If you would like to support the sustainability of our work, you can consider subscribing to "Vue - Official Insiders" to help alleviate the time pressure of finding funding support.
+If you would like to support the sustainability of our work, you can consider subscribing to `Vue - Official Insiders` to help alleviate the time pressure of finding funding support.
 
 ## Why subscribe?
 
