@@ -1,12 +1,12 @@
 Hello👋, I'm the author of Vue language tools and Volar.js. I have been working on Vue tooling for the past four years. Thanks to the support of StackBlitz and many sponsors, I have been able to work full-time on development for the past year and recently released version 2.0 after six months of development.
 
-The extensions and tools we develop are open source and completely free. This means that our work is sustained by the support of the community. Currently, our funding can only sustain me working full-time until October. Due to family and financial pressures, if we cannot obtain sufficient funding support, I will need to find a full-time job and temporarily leave OSS.
+The extensions and tools we develop are open source and completely free, which means our work is sustained by the support of the community. Like many other OSS projects, Volar / Vue language tools have always had sustainability issues.
 
-If you would like to support the sustainability of our work, you can consider subscribing to "Vue - Official Insiders" to help alleviate the time pressure of finding funding support.
+To address this, we have introduced the Insiders subscription plan, with the goal of improving the project's sustainability in a fair and non-detrimental way to anyone's interests.
 
 ## Why subscribe?
 
-- 🚀 Get early access to new features months before anyone else
+- 🚀 Get early access to [new features](https://github.com/vuejs/language-tools/blob/master/CHANGELOG_INSIDERS.md) months before anyone else
 
 - 🚀 You can accelerate a designated an issue per month, and the issue will be resolved or replied within 3 days
 
@@ -22,7 +22,7 @@ You simply need to [become a sponsor on GitHub Sponsor](https://github.com/spons
 
 ## How to unsubscribe?
 
-You can simply cancel your sponsorship at any time.
+Just feel free to cancel your sponsorship at any time.
 
 ## What changes in the release process?
 
