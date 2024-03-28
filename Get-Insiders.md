@@ -4,7 +4,7 @@ The extensions and tools we develop are open source and completely free, which m
 
 To address this, we have introduced the Insiders subscription plan, with the goal of improving the project's sustainability in a fair and non-detrimental way to anyone's interests.
 
-> If you have any questions about this project, you can refer to the [original discussion](https://github.com/vuejs/language-tools/discussions/4127) where the motivation behind this project and my answers to others are discussed.
+If you have any questions about this project, you can refer to the [original discussion](https://github.com/vuejs/language-tools/discussions/4127) where the motivation behind this project and my answers to others are discussed.
 
 ## Why subscribe?
 
