@@ -26,11 +26,11 @@ You simply need to [become a sponsor on GitHub Sponsor](https://github.com/spons
 
 Just feel free to cancel your sponsorship at any time.
 
-## What changes in the release process?
+## What changes in the development process?
 
-Both the stable version and the Insiders version will be developed simultaneously. The stable version will mainly focus on bug fixes, while the Insiders version will mainly introduce new features. When the minor version numbers of the two differ by 2~3, the lower version of Insiders will be merged into the stable version.
+Stable and Insiders versions will be developed in sync. The stable version will continue to focus on bug fixes, performance improvements, and compatibility updates for Vue.
 
-For example, when the Insiders version is 2.2.x or 2.3.x and the stable version is 2.0.x, the stable version will be updated to 2.1.x.
+The Insiders version will focus on the development of features specific to the VSCode editor.
 
 ## What features are exclusive to the Insiders version?
 
