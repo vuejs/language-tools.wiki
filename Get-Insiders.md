@@ -16,7 +16,7 @@ If you have any questions about this program, you can refer to the [original dis
 
 - ✅ Receive our gratitude, your name will appear on our GitHub Sponsors page and in the README of our extensions
 
-- ✅ Funds are used to directly support contributors. (Currently, I sponsor Volar contributors with approximately $500/mo, and your support will enable me to increase this amount.)
+- ✅ Funds are used to directly support contributors. (Currently, I sponsor Volar / Vue language tools contributors with ~$500/mo, and your support will enable me to increase this amount.)
 
 ## How to subscribe?
 
