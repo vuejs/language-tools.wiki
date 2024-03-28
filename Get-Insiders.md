@@ -36,10 +36,10 @@ For example, when the Insiders version is 2.2.x or 2.3.x and the stable version 
 
 > As of v2.1.0-insiders.1
 
-#### Reactions visualization
-
-![](https://github.com/volarjs/insiders/assets/16279759/45ee9090-3b16-4d20-99a5-08b5a0fd3c50)
-
 #### Template interpolation decorators
 
 ![](https://github.com/volarjs/insiders/assets/16279759/27a36203-7170-47ce-9fe2-323cf18f1f3b)
+
+#### Reactions visualization
+
+![](https://github.com/volarjs/insiders/assets/16279759/45ee9090-3b16-4d20-99a5-08b5a0fd3c50)
