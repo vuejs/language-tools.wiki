@@ -8,7 +8,7 @@ If you have any questions about this program, you can refer to the [original dis
 
 ## Why subscribe?
 
-- 🚀 Get early access to [new features](https://github.com/vuejs/language-tools/blob/master/CHANGELOG_INSIDERS.md) months before anyone else
+- 🚀 Get early access to new features months before anyone else
 
 - 🚀 You can accelerate a designated an issue per month, and the issue will be resolved or replied within 3 days
 
