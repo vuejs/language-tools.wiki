@@ -2,7 +2,7 @@ Hello👋, I'm the author of Vue language tools and Volar.js. I have been workin
 
 The extensions and tools we develop are open source and completely free, which means our work is sustained by the support of the community. Like many other OSS projects, Volar / Vue language tools have always had sustainability issues.
 
-To address this, we have introduced the Insiders subscription plan, with the goal of improving the project's sustainability in a fair and non-detrimental way to anyone's interests.
+To alleviate this, we have introduced the Insiders subscription plan, with the goal of improving the project's sustainability in a fair and non-detrimental way to anyone's interests.
 
 If you have any questions about this program, you can refer to the [original discussion](https://github.com/vuejs/language-tools/discussions/4127) where the motivation behind this program and my answers to other questions are discussed.
 
