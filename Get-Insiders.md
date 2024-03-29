@@ -28,7 +28,7 @@ We will be developing and regularly releasing new Insiders versions in that repo
 
 **愛發電**
 
-你只需 [加入「Insiders 方案」](https://afdian.net/a/johnsoncodehk)，你將可以在 [Insiders 電圈](https://afdian.net/group/1fd40ef8edcc11ee83ea52540025c377) 中獲取最新內部版本更新。
+你只需 [加入「Insiders 方案」](https://afdian.net/a/johnsoncodehk)，你將可以在 [Insiders 電圈](https://afdian.net/group/1fd40ef8edcc11ee83ea52540025c377) 中獲取最新內部版本更新，或提出你需要加部的 issue。
 
 ## How to unsubscribe?
 
