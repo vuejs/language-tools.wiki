@@ -20,15 +20,15 @@ If you have any questions about this program, you can refer to the [original dis
 
 ## How to subscribe?
 
-**Github Sponsor:**
+**Github Sponsor**
 
 Simply [become a $8/mo or $20/mo sponsor](https://github.com/sponsors/johnsoncodehk) and you will receive an invitation link to join the private repo. (If you haven't received an email, please check https://github.com/volarjs/insiders/invitations)
 
-**愛發電:**
+We will be developing and regularly releasing new Insiders versions in that repo.
+
+**愛發電**
 
 你只需 [加入「Insiders 方案」](https://afdian.net/a/johnsoncodehk)，你將可以在 Insiders 電圈中獲取最新內部版本更新。
-
-We will be developing and regularly releasing new Insiders versions in that repo.
 
 ## How to unsubscribe?
 
