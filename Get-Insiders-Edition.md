@@ -46,7 +46,7 @@ The Insiders version will focus on the development of features specific to the V
 
 #### Template interpolation decorators
 
-![](https://github.com/volarjs/insiders/assets/16279759/27a36203-7170-47ce-9fe2-323cf18f1f3b)
+![](https://github.com/vuejs/language-tools/assets/16279759/fc591552-834e-4fbb-ab47-1740f6f8a151)
 
 #### Reactions visualization
 
