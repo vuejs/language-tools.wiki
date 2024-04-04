@@ -1,1 +1,1 @@
-Move to https://github.com/vuejs/language-tools/wiki/Get-Insiders-Edition
+This page has been move to https://github.com/vuejs/language-tools/wiki/Get-Insiders-Edition
