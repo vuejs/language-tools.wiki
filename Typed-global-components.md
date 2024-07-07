@@ -24,6 +24,7 @@ Add the following to your `tsconfig.json`:
 {
   // ...
   "vueCompilerOptions": {
+    "strictTemplates": true,
     "lib": "@vue/runtime-core"
   }
   // ...
