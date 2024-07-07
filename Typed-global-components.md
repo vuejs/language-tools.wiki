@@ -5,27 +5,11 @@ Add a declaration file, eg. `globals.d.ts`:
 ```typescript
 import Test from './src/Test.vue'
 
-declare module '@vue/runtime-core' {
+export {}
+
+declare module 'vue' {
   export interface GlobalComponents {
     Test: typeof Test
   }
-}
-```
-### pnpm
-If you're using `pnpm`, please add `@vue/runtime-core` as a dependency.
-```bash
-pnpm add @vue/runtime-core
-```
-
-### tsconfig
-Add the following to your `tsconfig.json`:
-```js
-{
-  // ...
-  "vueCompilerOptions": {
-    "strictTemplates": true,
-    "lib": "@vue/runtime-core"
-  }
-  // ...
 }
 ```
