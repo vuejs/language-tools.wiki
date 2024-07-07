@@ -3,11 +3,10 @@ After [registering your global components](https://vuejs.org/guide/components/re
 ### Type declaration
 Add a declaration file, eg. `globals.d.ts`:
 ```typescript
-import { type GlobalComponents as A } from '@vue/runtime-core'
 import Test from './src/Test.vue'
 
 declare module '@vue/runtime-core' {
-  export interface GlobalComponents extends A {
+  export interface GlobalComponents {
     Test: typeof Test
   }
 }
