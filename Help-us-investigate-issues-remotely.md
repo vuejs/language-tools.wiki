@@ -1,0 +1,13 @@
+Recently, we have received many error reports that the maintainers cannot reproduce, making the investigation very difficult.
+
+If you have reported an issue that we find hard to reproduce and are willing to assist us via remote desktop, please ping @johnsoncodehk in the #language-tools channel on the Vue Land Discord server, and I will schedule a time to investigate the issue with you.
+
+Preparations you need to make:
+
+- Install AnyDesk or Tencent Meeting
+- Ensure there are no uncommitted important changes in your repo
+
+During the investigation, we may:
+
+- Modify your repo's code to attempt to reproduce the issue
+- Clone the vuejs/language-tools repo and debug on your machine
