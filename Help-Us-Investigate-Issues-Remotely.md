@@ -4,7 +4,7 @@ If you have reported an issue that we find hard to reproduce and are willing to 
 
 Preparations you need to make:
 
-- Install AnyDesk or Tencent Meeting
+- Install [AnyDesk](https://anydesk.com/) or [Tencent Meeting](https://meeting.tencent.com/)
 - Ensure there are no uncommitted important changes in your repo
 
 During the investigation, we may:
