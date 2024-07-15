@@ -10,4 +10,4 @@ Preparations you need to make:
 During the investigation, we may:
 
 - Modify your repo's code to attempt to reproduce the issue
-- Clone the vuejs/language-tools repo and debug on your machine
+- Clone the [vuejs/language-tools](https://github.com/vuejs/language-tools) repo and debug on your machine
