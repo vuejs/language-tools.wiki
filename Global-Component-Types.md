@@ -3,7 +3,7 @@ After [registering your global components](https://vuejs.org/guide/components/re
 ### Type declaration
 Add a declaration file, eg. `globals.d.ts`:
 ```typescript
-import Test from './src/Test.vue'
+import {default as Test} from './src/Test.vue'
 
 export {}
 
