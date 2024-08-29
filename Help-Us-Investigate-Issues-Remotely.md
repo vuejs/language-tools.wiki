@@ -1,6 +1,6 @@
 Recently, we have received many error reports that the maintainers cannot reproduce, making the investigation very difficult.
 
-If you have reported an issue that we find hard to reproduce and are willing to assist us via remote desktop, please ping @johnsoncodehk + @KazariEX in the #language-tools channel on the [Vue Land](https://discord.gg/vue) Discord server, and I will schedule a time to investigate the issue with you.
+If you have reported an issue that we find hard to reproduce and are willing to assist us via remote desktop, please ping @johnsoncodehk + @KazariEX in the #language-tools channel on the [Vue Land](https://discord.gg/vue) Discord server, and we will schedule a time to investigate the issue with you.
 
 Preparations you need to make:
 
