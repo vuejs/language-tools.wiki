@@ -8,9 +8,9 @@ If you have any questions about this program, you can refer to the [original dis
 
 ## Why subscribe?
 
-- 🚀 Get early access to new features months before anyone else
+- 🚀 Get more advanced features
 
-- 🚀 You can accelerate a designated an issue per month, and the issue will be resolved or replied within 3 days
+- 🚀 Issues fast track
 
 - ✅ Support our work and allow us to continue focusing on development
 
@@ -26,9 +26,13 @@ Simply [become a $8/mo or $20/mo sponsor](https://github.com/sponsors/johnsoncod
 
 We will be developing and regularly releasing new Insiders versions in that repo.
 
+When the cumulative sponsorship amount reaches $200, you will receive permanent access.
+
 **愛發電**
 
-你只需 [加入「Insiders 方案」](https://afdian.net/a/johnsoncodehk)，你將可以在 [Insiders 電圈](https://afdian.net/group/1fd40ef8edcc11ee83ea52540025c377) 中獲取最新內部版本更新，或指定需要加速的 issue 連結。
+你只需 [加入「Insiders 方案」](https://afdian.net/a/johnsoncodehk)，你將可以在 [Insiders 電圈](https://afdian.net/group/1fd40ef8edcc11ee83ea52540025c377) 中獲取最新內部版本更新以及加入我們的技術支持微信群。
+
+累計贊助金額達到 1400 後可永久訪問內部版本。
 
 ## How to unsubscribe?
 
@@ -39,15 +43,3 @@ Just feel free to cancel your sponsorship at any time.
 Stable and Insiders versions will be developed in sync. The stable version will continue to focus on bug fixes, performance improvements, and compatibility updates for Vue.
 
 The Insiders version will focus on the development of features specific to the VSCode editor.
-
-## What features are exclusive to the Insiders version?
-
-> As of v2.1.0-insiders.1
-
-#### Template interpolation decorators
-
-![](https://github.com/vuejs/language-tools/assets/16279759/fc591552-834e-4fbb-ab47-1740f6f8a151)
-
-#### Reactions visualization
-
-![](https://github.com/vuejs/language-tools/assets/16279759/b90d3d05-f98c-42a0-b011-448af00a0c06)
