@@ -26,7 +26,7 @@ Simply [become a $8/mo or $20/mo sponsor](https://github.com/sponsors/johnsoncod
 
 We will be developing and regularly releasing new Insiders versions in that repo.
 
-When the cumulative sponsorship amount reaches $200, you will receive permanent access.
+When the cumulative sponsorship amount reaches $200, you will have permanent access to the insider version.
 
 **愛發電**
 
