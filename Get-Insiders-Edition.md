@@ -30,7 +30,7 @@ When the cumulative sponsorship amount reaches $200 (Includes one-time sponsorsh
 
 **愛發電**
 
-你只需 [加入「Insiders 方案」](https://afdian.net/a/johnsoncodehk)，你將可以在 [Insiders 電圈](https://afdian.net/group/1fd40ef8edcc11ee83ea52540025c377) 中獲取最新內部版本更新以及加入我們的技術支持微信群。
+你只需 [加入「Insiders 方案」](https://afdian.com/a/johnsoncodehk)，你將可以在 [Insiders 電圈](https://afdian.net/group/1fd40ef8edcc11ee83ea52540025c377) 中獲取最新內部版本更新以及加入我們的技術支持微信群。
 
 累計贊助金額達到 1400 （包含一次性贊助）後可永久訪問內部版本。
 
