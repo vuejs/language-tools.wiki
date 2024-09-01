@@ -22,7 +22,7 @@ If you have any questions about this program, you can refer to the [original dis
 
 **Github Sponsor**
 
-Simply [become a $8/mo or $20/mo sponsor](https://github.com/sponsors/johnsoncodehk) and you will receive an invitation link to join the private repo. (If you haven't received an email, please check https://github.com/volarjs/insiders/invitations)
+Simply [become a $3/mo sponsor](https://github.com/sponsors/johnsoncodehk) and you will receive an invitation link to join the private repo. (If you haven't received an email, please check https://github.com/volarjs/insiders/invitations)
 
 We will be developing and regularly releasing new Insiders versions in that repo.
 
