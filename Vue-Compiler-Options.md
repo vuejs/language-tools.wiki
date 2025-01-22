@@ -64,22 +64,25 @@ If a file's extension matches this option, it will be parsed as HTML.
 - Type: `boolean | object`
 - Default: `false`
 
-Enables strict templates. When set to `true`, both `attributes` and `components` options are enabled.
+Enables strict templates. When set to `true`, All `checkUnknown*` options will be enabled.
 
-> [!NOTE]
-> `attributes` and `components` options has not been supported in the current version.
-
-### attributes
+## checkUnknownProps
 
 - Type: `boolean`
 
-By default, components allow passing in unknown `props` and `events`. Enabling this option will cause VLS to report errors for unknown attributes.
+Check unknown props. If not set, uses the `strictTemplates` value.
 
-### components
+## checkUnknownEvents
 
 - Type: `boolean`
 
-By default, unknown components can be used in templates. Enabling this option will cause VLS to report errors for unknown components.
+Check unknown events. If not set, uses the `strictTemplates` value.
+
+## checkUnknownComponents
+
+- Type: `boolean`
+
+Check unknown components. If not set, uses the `strictTemplates` value.
 
 ## skipTemplateCodegen
 
