@@ -64,7 +64,7 @@ If a file's extension matches this option, it will be parsed as HTML.
 - Type: `boolean | object`
 - Default: `false`
 
-Enables strict templates. When set to `true`, All `checkUnknown*` options will be enabled.
+Enables strict templates. When set to `true`, all `checkUnknown*` options will be enabled.
 
 ## checkUnknownProps
 
