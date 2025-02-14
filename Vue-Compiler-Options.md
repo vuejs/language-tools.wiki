@@ -78,6 +78,12 @@ Check unknown props. If not set, uses the `strictTemplates` value.
 
 Check unknown events. If not set, uses the `strictTemplates` value.
 
+## checkUnknownDirectives
+
+- Type: `boolean`
+
+Check unknown directives. If not set, uses the `strictTemplates` value.
+
 ## checkUnknownComponents
 
 - Type: `boolean`
