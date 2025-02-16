@@ -66,25 +66,25 @@ If a file's extension matches this option, it will be parsed as HTML.
 
 Enables strict templates. When set to `true`, all `checkUnknown*` options will be enabled.
 
-## checkUnknownProps
+## checkUnknownProps <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
 
 Check unknown props. If not set, uses the `strictTemplates` value.
 
-## checkUnknownEvents
+## checkUnknownEvents <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
 
 Check unknown events. If not set, uses the `strictTemplates` value.
 
-## checkUnknownDirectives
+## checkUnknownDirectives <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
 
 Check unknown directives. If not set, uses the `strictTemplates` value.
 
-## checkUnknownComponents
+## checkUnknownComponents <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
 
@@ -97,7 +97,7 @@ Check unknown components. If not set, uses the `strictTemplates` value.
 
 Skips codegen for templates. When enabled, all semantic features related to templates are disabled.
 
-## fallthroughAttributes
+## fallthroughAttributes <sup>`v2.1.0`</sup>
 
 - Type: `boolean`
 - Default: `false`
@@ -176,15 +176,15 @@ Specifies macros exported from Vue and the identifiers that can trigger them, wi
 
 Specifies certain composables with special type support from VLS and the identifiers that can trigger them.
 
-### useAttrs
+### useAttrs <sup>`v2.2.2`</sup>
 
-### useCssModule
+### useCssModule <sup>`v2.1.0`</sup>
 
 Provides type support with `<style module="...">`.
 
-### useSlots
+### useSlots <sup>`v2.2.0`</sup>
 
-### useTemplateRef
+### useTemplateRef <sup>`v2.1.0`</sup>
 
 Provides type support with `<Comp ref="...">`.
 
