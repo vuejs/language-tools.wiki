@@ -69,60 +69,70 @@ Enables strict templates. When set to `true`, all `checkUnknown*` options will b
 ## checkUnknownProps <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Check unknown props. If not set, uses the `strictTemplates` value.
 
 ## checkUnknownEvents <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Check unknown events. If not set, uses the `strictTemplates` value.
 
 ## checkUnknownDirectives <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Check unknown directives. If not set, uses the `strictTemplates` value.
 
 ## checkUnknownComponents <sup>`v2.2.2`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Check unknown components. If not set, uses the `strictTemplates` value.
 
 ## inferComponentDollarEl <sup>`v2.2.4`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Infer `$el` type on the component instance.
 
 ## inferComponentDollarRefs <sup>`v2.2.4`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Infer `$refs` type on the component instance.
 
 ## inferTemplateDollarAttrs <sup>`v2.2.4`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Infer `$attrs` type in the template and the return type of `useAttrs`.
 
 ## inferTemplateDollarEl <sup>`v2.2.4`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Infer `$el` type in the template.
 
 ## inferTemplateDollarRefs <sup>`v2.2.4`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Infer `$refs` type in the template.
 
 ## inferTemplateDollarSlots <sup>`v2.2.4`</sup>
 
 - Type: `boolean`
+- Default: `false`
 
 Infer `$slots` type in the template and the return type of `useSlots`.
 
