@@ -90,6 +90,42 @@ Check unknown directives. If not set, uses the `strictTemplates` value.
 
 Check unknown components. If not set, uses the `strictTemplates` value.
 
+## inferComponentDollarEl <sup>`v2.2.4`</sup>
+
+- Type: `boolean`
+
+Infer `$el` type on the component instance.
+
+## inferComponentDollarRefs <sup>`v2.2.4`</sup>
+
+- Type: `boolean`
+
+Infer `$refs` type on the component instance.
+
+## inferTemplateDollarAttrs <sup>`v2.2.4`</sup>
+
+- Type: `boolean`
+
+Infer `$attrs` type in the template and the return type of `useAttrs`.
+
+## inferTemplateDollarEl <sup>`v2.2.4`</sup>
+
+- Type: `boolean`
+
+Infer `$el` type in the template.
+
+## inferTemplateDollarRefs <sup>`v2.2.4`</sup>
+
+- Type: `boolean`
+
+Infer `$refs` type in the template.
+
+## inferTemplateDollarSlots <sup>`v2.2.4`</sup>
+
+- Type: `boolean`
+
+Infer `$slots` type in the template and the return type of `useSlots`.
+
 ## skipTemplateCodegen
 
 - Type: `boolean`
