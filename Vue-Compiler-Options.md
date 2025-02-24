@@ -23,7 +23,7 @@ This option can be configured globally in the `vueCompilerOptions` field of the 
 - Type: `number`
 - Default: `3.3`
 
-Specifies the Vue version. If not specified, the `vue` package version in the current workspace is used.
+Specifies the Vue version. If not specified, the `vue` package version in the current workspace will be used.
 
 ## lib
 
