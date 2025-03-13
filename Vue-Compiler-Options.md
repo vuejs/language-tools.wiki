@@ -71,7 +71,7 @@ Enables strict templates. When set to `true`, all `checkUnknown*` options will b
 - Type: `boolean
 - Default: `false`
 
-Strict `v-model` type-checking. If not set, uses the 'strictTemplates' value.
+Strict type constraints of `v-model`. If not set, uses the 'strictTemplates' value.
 
 ## checkUnknownProps <sup>`v2.2.2`</sup>
 
