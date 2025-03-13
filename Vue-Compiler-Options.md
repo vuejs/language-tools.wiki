@@ -184,6 +184,13 @@ In this case, the completion will automatically include all available attributes
 > [!WARNING]
 > Since this option analyzes a large amount of types, it may significantly reduce the performance of VLS. Use with caution.
 
+## fallthroughComponentNames <sup>`v2.2.4`</sup>
+
+- Type: `string[]`
+- Default: `["Transition", "KeepAlive", "Teleport", "Suspense"]`
+
+Component names that will be transparent when collecting single root child nodes and fallthrough attributes.
+
 ## dataAttributes
 
 - Type: `string[]`
