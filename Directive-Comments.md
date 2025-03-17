@@ -1,4 +1,4 @@
-We have a series of directive comments to control the codegen or diagnosis in the template.
+VLS has a series of directive comments to control the codegen or diagnosis in the template.
 
 ## @vue-ignore
 
