@@ -1,4 +1,4 @@
-VLS has a series of directive comments to control the codegen or diagnosis in the template.
+VLS has a series of directive comments to control the codegen or diagnostics in the template.
 
 ## @vue-ignore
 
@@ -20,7 +20,7 @@ If the next node has any errors, suppress them from being reporting, otherwise r
   <!-- @vue-expect-error suppress errors of next node as expected -->
   <Comp :string="1" />
 
-  <!-- @vue-expect-error trigger a typescript diagnosis because there is no error at the next node -->
+  <!-- @vue-expect-error trigger a typescript diagnostic because there is no error at the next node -->
   <Comp string="1" />
 </template>
 ```
