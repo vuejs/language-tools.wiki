@@ -68,7 +68,7 @@ Enables strict templates. When set to `true`, all `checkUnknown*` options will b
 
 ## strictVModel <sup>`v3.0.0`</sup>
 
-- Type: `boolean
+- Type: `boolean`
 - Default: `false`
 
 Strict type constraints of `v-model`. If not set, uses the `strictTemplates` value.
