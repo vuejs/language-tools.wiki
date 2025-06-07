@@ -45,16 +45,9 @@ local vue_ls_config = {
   -- If you are not using mason
   -- You have to make sure `init_options.typescript.tsdk` is set for the projects do not have typescript installed(aka, no typescript dependency in `package.json`).
   --- @see Mason https://github.com/mason-org/mason-lspconfig.nvim/blob/main/lua/mason-lspconfig/lsp/vue_ls.lua
-  init_options = {
-    typescript = {
-      tsserverRequestCommand = {
-        'typescript.tsserverRequest',
-        'typescript.tsserverResponse',
-      },
-    },
-  },
+  init_options = {},
   on_init = function(client)
-    client.handlers['typescript.tsserverRequest'] = function(_, result, context)
+    client.handlers['tsserver/request'] = function(_, result, context)
       local clients = vim.lsp.get_clients({ bufnr = context.bufnr, name = 'vtsls' })
       if #clients == 0 then
         vim.notify('Could not found `vtsls` lsp client, vue_lsp would not work with it.', vim.log.levels.ERROR)
@@ -63,7 +56,7 @@ local vue_ls_config = {
       local ts_client = clients[1]
 
       local param = unpack(result)
-      local command, payload, id = unpack(param)
+      local id, command, payload = unpack(param)
       ts_client:exec_cmd({
         command = 'typescript.tsserverRequest',
         arguments = {
@@ -73,7 +66,7 @@ local vue_ls_config = {
       }, { bufnr = context.bufnr }, function(_, r)
           local response_data = { { id, r.body } }
           ---@diagnostic disable-next-line: param-type-mismatch
-          client:notify('typescript.tsserverResponse', response_data)
+          client:notify('tsserver/response', response_data)
         end)
     end
   end,
