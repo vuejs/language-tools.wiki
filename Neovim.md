@@ -96,5 +96,5 @@ Check out this [discussion](https://github.com/vuejs/language-tools/discussions/
 
 ## Vue 2 Support
 
-Vue 2 support has be removed in v3, if you want to use `vue_lsp` with vue 2 please install `vue_language_server@2` and follow these steps:https://github.com/vuejs/language-tools/tree/v2?tab=readme-ov-file#community-integration_
+Vue 2 support has be removed in v3, if you want to use `vue_lsp` with vue 2 please install `@vue/language-server@2` and follow these steps:https://github.com/vuejs/language-tools/tree/v2?tab=readme-ov-file#community-integration_
 
