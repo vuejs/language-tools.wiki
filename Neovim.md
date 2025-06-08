@@ -42,10 +42,6 @@ local vtsls_config = {
   filetypes = { 'typescript', 'javascript', 'javascriptreact', 'typescriptreact', 'vue' },
 }
 local vue_ls_config = {
-  -- If you are not using mason
-  -- You have to make sure `init_options.typescript.tsdk` is set for the projects do not have typescript installed(aka, no typescript dependency in `package.json`).
-  --- @see Mason https://github.com/mason-org/mason-lspconfig.nvim/blob/main/lua/mason-lspconfig/lsp/vue_ls.lua
-  init_options = {},
   on_init = function(client)
     client.handlers['tsserver/request'] = function(_, result, context)
       local clients = vim.lsp.get_clients({ bufnr = context.bufnr, name = 'vtsls' })
