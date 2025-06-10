@@ -235,14 +235,9 @@ Specifies a string pattern for attributes to be treated as HTML attributes, inst
 ## optionsWrapper
 
 - Type: `[string, string]`
+- Default: `[`(await import('${lib}')).defineComponent(`, `)`]`
 
-Specifies how to wrap the exported object when using `export default` syntax. Default value:
-
-```ts
-target >= 2.7
-  ? [`(await import('${lib}')).defineComponent(`, `)`]
-  : [`(await import('${lib}')).default.extend(`, `)`]
-```
+Specifies how to wrap the exported object when using `export default` syntax.
 
 ## macros
 
