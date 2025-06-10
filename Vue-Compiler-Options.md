@@ -66,12 +66,26 @@ If a file's extension matches this option, it will be parsed as HTML.
 
 Enables strict templates. When set to `true`, all `checkUnknown*` options will be enabled.
 
+## strictSlotChildren <sup>`v3.0.0`</sup>
+
+- Type: `boolean`
+- Default: `false`
+
+Strict type constraints of slot children. If not set, uses the 'strictTemplates' value.
+
 ## strictVModel <sup>`v3.0.0`</sup>
 
 - Type: `boolean`
 - Default: `false`
 
 Strict type constraints of `v-model`. If not set, uses the `strictTemplates` value.
+
+## strictCssModules <sup>`v3.0.0`</sup>
+
+- Type: `boolean`
+- Default: `false`
+
+Strict type checking of CSS modules.
 
 ## checkUnknownProps <sup>`v2.2.2`</sup>
 
@@ -184,6 +198,20 @@ In this case, the completion will automatically include all available attributes
 > [!WARNING]
 > Since this option analyzes a large amount of types, it may significantly reduce the performance of VLS. Use with caution.
 
+## resolveStyleImports <sup>`v3.0.0`</sup>
+
+- Type: `boolean`
+- Default: `false`
+
+Specifies whether to generate type imports for external CSS files by `<style src=\"...\">` or `@import \"...\"`.
+
+## resolveStyleClassNames <sup>`v3.0.0`</sup>
+
+- Type: `boolean | "scoped"`
+- Default: `"scoped"`
+
+Specifies the resolution strategy for CSS class names in the `<style>` block which will provide completion and document links in the template.
+
 ## fallthroughComponentNames <sup>`v2.2.4`</sup>
 
 - Type: `string[]`
@@ -255,20 +283,6 @@ By default, `templateRef` can also trigger this composable, making it easier to 
 - Type: `string[]`
 
 Specifies file paths for `VueLanguagePlugin` objects.
-
-## experimentalDefinePropProposal
-
-- Type: `"kevinEdition" | "johnsonEdition" | false`
-- Default: `false`
-
-See: [Vue Macros](https://vue-macros.dev/macros/define-prop.html)
-
-## experimentalResolveStyleCssClasses
-
-- Type: `"scoped" | "always" | "never"`
-- Default: `"scoped"`
-
-Specifies the resolution strategy for CSS class names in the `<style>` block. By default, only resolves when `scoped` is used, while also providing documentation links for class names in the template.
 
 ## experimentalModelPropName
 
