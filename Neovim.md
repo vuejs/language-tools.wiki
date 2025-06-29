@@ -12,6 +12,8 @@ npm install -g @vue/language-server
 ```
 
 ## Configuration
+> [!IMPORTANT]
+> V3 ONLY work with vtsls, as `ts_ls` does not handle `typescript.tsserverRequest` command.
 
 ```lua
 -- If you are using mason.nvim, you can get the ts_plugin_path like this
