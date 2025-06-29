@@ -13,10 +13,6 @@ npm install -g @vue/language-server
 
 ## Configuration
 
-> [!IMPORTANT]
-> V3 **ONLY** work with `vtsls`, if you are using `ts_ls`, either switch to `vtsls` or create an issue on `ts_ls`.
-> See: https://github.com/yioneko/vtsls/issues/249#issuecomment-2866277424 and https://github.com/yioneko/vtsls/blob/main/packages/service/patches/260-allow-any-tsserver-commands.patch for the reference.
-
 ```lua
 -- If you are using mason.nvim, you can get the ts_plugin_path like this
 -- For Mason v1,
