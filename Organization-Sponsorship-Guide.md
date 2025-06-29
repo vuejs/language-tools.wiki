@@ -21,7 +21,7 @@ For sponsoring non-Org members (e.g., contractors):
 - Contact us for manual setup.
 
 ## Troubleshooting
-- Ensure the `vue-official-licensed` team is **public** (If exists).
+- Ensure the `vue-official-licensed` team (If exists) is **public**.
 - Changes may take **30 minutes** to sync.
 
 **Questions?** Email: johnsoncodehk@gmail.com
