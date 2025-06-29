@@ -1,15 +1,15 @@
 ## Eligibility
-- **Only GitHub Organization members** are eligible for sponsored licenses.  
+- **Only GitHub Organization members** are eligible for sponsored licenses.
 - Personal GitHub accounts (outside an Org) require manual approval.
 
 ## Default License Allocation
-- Licenses are automatically granted to **all members** of your GitHub Organization (including private members).  
-- If your Org exceeds the sponsored tier’s seat limit:  
-  - Members are prioritized by **join date** (earliest members first).  
+- Licenses are automatically granted to **all members** of your GitHub Organization.
+- If your Org exceeds the sponsored tier’s seat limit:
+  - Members are prioritized by **join date** (earliest members first).
 
 ## Whitelist Option (Recommended)
-To explicitly specify licensed members:  
-1. Create a **public** Team named exactly:  
+To explicitly specify licensed members:
+1. Create a **public** Team named exactly:
    ```text
    vue-official-licensed
    ```
