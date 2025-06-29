@@ -7,7 +7,7 @@
 - If your Org exceeds the sponsored tier’s seat limit:
   - Members are prioritized by **join date** (earliest members first).
 
-## Whitelist Option (Recommended)
+## Whitelist Option
 To explicitly specify licensed members:
 1. Create a **public** Team named exactly:
    ```text
