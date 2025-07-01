@@ -172,8 +172,8 @@ Skips codegen for templates. When enabled, all semantic features related to temp
 Type support for fallthrough attributes. When enabled, if a component always contains only one root node or uses `v-bind="$attrs"` on an element, it will attempt to capture all HTML attributes of those elements (or, if a component, it will recursively capture its props and possible fallthrough attributes) and apply them to its own props. For example:
 
 ```vue
+<!-- main.vue -->
 <script setup lang="ts">
-// main.vue
 import Child from "./child.vue";
 </script>
 
@@ -184,8 +184,8 @@ import Child from "./child.vue";
 ```
 
 ```vue
+<!-- child.vue -->
 <script setup lang="ts">
-//child.vue
 </script>
 
 <template>
