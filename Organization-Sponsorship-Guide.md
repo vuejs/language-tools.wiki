@@ -13,7 +13,6 @@
      ```text
      https://github.com/sponsors/johnsoncodehk
      ```
-   - Any sponsorship tier qualifies
 
 ## Eligibility
 - **Only GitHub Organization members** are eligible for sponsored licenses.
