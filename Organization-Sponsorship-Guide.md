@@ -25,8 +25,7 @@ Employees must either:
   ```text
   Vue: Verify Sponsor Status
   ```
-
-Then select "via GitHub Organization"
+  Then select "via GitHub Organization"
 
 ## Default License Allocation
 - Licenses are automatically granted to **all members** of your GitHub Organization.
