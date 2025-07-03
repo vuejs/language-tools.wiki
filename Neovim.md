@@ -32,13 +32,18 @@ local vue_plugin = {
   configNamespace = 'typescript',
 }
 local vtsls_config = {
-  init_options = {
-    plugins = {
-      vue_plugin,
+  settings = {
+    vtsls = {
+      tsserver = {
+        globalPlugins = {
+          vue_plugin,
+        },
+      },
     },
   },
   filetypes = { 'typescript', 'javascript', 'javascriptreact', 'typescriptreact', 'vue' },
 }
+
 local vue_ls_config = {
   on_init = function(client)
     client.handlers['tsserver/request'] = function(_, result, context)
