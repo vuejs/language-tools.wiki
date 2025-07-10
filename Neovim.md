@@ -49,7 +49,7 @@ local vue_ls_config = {
     client.handlers['tsserver/request'] = function(_, result, context)
       local clients = vim.lsp.get_clients({ bufnr = context.bufnr, name = 'vtsls' })
       if #clients == 0 then
-        vim.notify('Could not found `vtsls` lsp client, `vue_ls` would not work without it.', vim.log.levels.ERROR)
+        vim.notify('Could not find `vtsls` lsp client, `vue_ls` would not work without it.', vim.log.levels.ERROR)
         return
       end
       local ts_client = clients[1]
