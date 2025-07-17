@@ -32,6 +32,12 @@ Specifies the Vue version. If not specified, the `vue` package version in the cu
 
 Specifies the Vue package name.
 
+## globalTypesPath <sup>`v3.0.2`</sup>
+
+- Types: `string`
+
+Path to the global types file. Manual configuration is required when `node_modules` does not exist in the environment.
+
 ## extensions
 
 - Type: `string[]`
@@ -61,17 +67,10 @@ If a file's extension matches this option, it will be parsed as HTML.
 
 ## strictTemplates
 
-- Type: `boolean | object`
-- Default: `false`
-
-Enables strict templates. When set to `true`, all `checkUnknown*` options will be enabled.
-
-## strictSlotChildren <sup>`v3.0.0`</sup>
-
 - Type: `boolean`
 - Default: `false`
 
-Strict type constraints of slot children. If not set, uses the 'strictTemplates' value.
+Enables strict templates. When set to `true`, all `checkUnknown*` options will be enabled.
 
 ## strictVModel <sup>`v3.0.0`</sup>
 
