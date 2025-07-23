@@ -15,6 +15,9 @@ npm install -g @vue/language-server
 > [!IMPORTANT]
 > V3 ONLY work with vtsls, as `ts_ls` does not handle `typescript.tsserverRequest` command.
 
+> [!IMPORTANT]
+> If you are on the recent `nvim-lspcofing`, you do **NOT** have to config `on_init`. See: https://github.com/neovim/nvim-lspconfig/pull/3943
+
 ```lua
 -- If you are using mason.nvim, you can get the ts_plugin_path like this
 -- For Mason v1,
@@ -43,7 +46,9 @@ local vtsls_config = {
   },
   filetypes = { 'typescript', 'javascript', 'javascriptreact', 'typescriptreact', 'vue' },
 }
-
+-- If you are on most recent `nvim-lspconfig`
+local vue_ls_coonfig = {}
+-- If you are not on most recent `nvim-lspconfig` or you want to override
 local vue_ls_config = {
   on_init = function(client)
     client.handlers['tsserver/request'] = function(_, result, context)
