@@ -19,6 +19,16 @@ npm install -g @vue/language-server
 > [!IMPORTANT]
 > If you are on the recent `nvim-lspcofing`, you do **NOT** have to config `on_init`. See: https://github.com/neovim/nvim-lspconfig/pull/3943
 
+> [!IMPORTANT]
+> `vue_ls` was renamed from `volar` in `nvim-lspconfig` and `mason`
+> Mason PR: https://github.com/mason-org/mason-lspconfig.nvim/pull/561
+> nvim-lspconfig PR: https://github.com/neovim/nvim-lspconfig/pull/3843
+
+
+> [!IMPORTANT]
+> For `lazyvim` user, since `mason` is locked at version 1 in lazyvim, please read through this issue for more information:
+> https://github.com/LazyVim/LazyVim/issues/6236 
+
 ```lua
 -- If you are using mason.nvim, you can get the ts_plugin_path like this
 -- For Mason v1,
