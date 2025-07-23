@@ -12,6 +12,7 @@ npm install -g @vue/language-server
 ```
 
 ## Configuration
+
 > [!IMPORTANT]
 > V3 ONLY work with vtsls, as `ts_ls` does not handle `typescript.tsserverRequest` command.
 
@@ -86,6 +87,10 @@ local lspconfig = require('lspconfig')
 lspconfig.vtsls.setup vtsls_config
 lspconfig.vue_ls.setup vue_ls_config
 ```
+
+### I am not and do not want to use `nvim-lspconfig`
+
+To make the lsp work without `nvim-lspconig` the only extra options you have to maintain are `cmd`, `filetypes` and `root_markers`.(Assume you are on nvim 0.11)
 
 ## Custom Component Highlight
 
