@@ -80,7 +80,11 @@ local vue_ls_config = {
           payload,
         },
       }, { bufnr = context.bufnr }, function(_, r)
-          local response_data = { { id, r.body } }
+          local response = r and r.body or nil
+          -- TODO: handle error or response nil here
+          -- NOTE: Do NOT return if there's an error or no response, just return nil back to the vue_ls to prevent memory leak
+          local response_data = { { id, response } }
+
           ---@diagnostic disable-next-line: param-type-mismatch
           client:notify('tsserver/response', response_data)
         end)
