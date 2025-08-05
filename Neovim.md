@@ -110,7 +110,18 @@ To make the lsp work without `nvim-lspconig` the only extra options you have to 
 
 Since 3.0.2, semantic tokens are handled on the `vue_ls` side rather than `tsserver`, and the token name has changed, to adopt this change you have to: 
 
-1. set `client.server_capabilities.semanticTokensProvider.full = true` (To be fixed, see #5542), you can also set this to false for `vtsls` if the filetype is `vue`.
+1. set `client.server_capabilities.semanticTokensProvider.full = true` (To be fixed, see #5542), you can also set this to false for `vtsls` if the filetype is `vue`(Note: you have to set back to true if none vue).
+
+```lua
+-- vtsls
+on_attach = function(client)
+  if vim.bo.filetype == 'vue' then
+    existing_capabilities.semanticTokensProvider.full = false
+  else
+    existing_capabilities.semanticTokensProvider.full = true
+  end
+end
+```
 2. Set highlight group `@lsp.type.component`, to preserve the old behavior you can link it to `@type`
 ## nvim-cmp integration
 
