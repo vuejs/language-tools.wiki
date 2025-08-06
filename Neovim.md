@@ -13,8 +13,6 @@ npm install -g @vue/language-server
 
 ## Configuration
 
-> [!IMPORTANT]
-> V3 ONLY work with vtsls, as `ts_ls` does not handle `typescript.tsserverRequest` command.
 
 > [!IMPORTANT]
 > If you are on the recent `nvim-lspcofing`, you do **NOT** have to config `on_init`. See: https://github.com/neovim/nvim-lspconfig/pull/3943
@@ -39,6 +37,7 @@ npm install -g @vue/language-server
 -- or even
 -- local vue_language_server_path = vim.fn.stdpath('data') .. "/mason/packages/vue-language-server/node_modules/@vue/language-server"
 local vue_language_server_path = '/path/to/@vue/language-server'
+local tsserver_filetypes = { 'typescript', 'javascript', 'javascriptreact', 'typescriptreact', 'vue' }
 local vue_plugin = {
   name = '@vue/typescript-plugin',
   location = vue_language_server_path,
@@ -55,8 +54,18 @@ local vtsls_config = {
       },
     },
   },
-  filetypes = { 'typescript', 'javascript', 'javascriptreact', 'typescriptreact', 'vue' },
+  filetypes = tsserver_filetypes,
 }
+
+local ts_ls_config = {
+  init_options = {
+    plugins = {
+      vue_plugin,
+    },
+  },
+  filetypes = tsserver_filetypes,
+}
+
 -- If you are on most recent `nvim-lspconfig`
 local vue_ls_coonfig = {}
 -- If you are not on most recent `nvim-lspconfig` or you want to override
@@ -94,11 +103,15 @@ local vue_ls_config = {
 -- nvim 0.11 or above
 vim.lsp.config('vtsls', vtsls_config)
 vim.lsp.config('vue_ls', vue_ls_config)
-vim.lsp.enable({'vtsls', 'vue_ls'})
+vim.lsp.config('ts_ls', ts_ls_config)
+vim.lsp.enable({'vtsls', 'vue_ls'}) -- If using `ts_ls` replace `vtsls` to `ts_ls`
 
 -- nvim below 0.11
 local lspconfig = require('lspconfig')
+-- If using vtsls
 lspconfig.vtsls.setup vtsls_config
+-- If using ts_ls
+lspconfig.ts_ls.setup ts_ls_config
 lspconfig.vue_ls.setup vue_ls_config
 ```
 
