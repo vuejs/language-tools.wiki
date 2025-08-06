@@ -80,7 +80,7 @@ local vue_ls_config = {
       vim.list_extend(clients, vtsls_clients)
 
       if #clients == 0 then
-        vim.notify('Could not find `vtsls` lsp client, `vue_ls` would not work without it.', vim.log.levels.ERROR)
+        vim.notify('Could not find `vtsls` or `ts_ls` lsp client, `vue_ls` would not work without it.', vim.log.levels.ERROR)
         return
       end
       local ts_client = clients[1]
