@@ -129,7 +129,7 @@ To make the lsp work without `nvim-lspconig` the only extra options you have to 
 
 Since 3.0.2, semantic tokens are handled on the `vue_ls` side rather than `tsserver`, and the token name has changed, to adopt this change you have to: 
 
-1. ~~set `client.server_capabilities.semanticTokensProvider.full = true` (To be fixed, see #5542)~~`semanticTokensProvider.full` set to `true` from `v3.0.5`, you can also set this to false for `vtsls` if the filetype is `vue`(Note: you have to set back to true if none vue).
+1. ~~set `client.server_capabilities.semanticTokensProvider.full = true` (To be fixed, see #5542)~~`semanticTokensProvider.full` set to `true` from `v3.0.5`, you can also set this to false for `vtsls` or `ts_ls` if the filetype is `vue`(Note: you have to set back to true if none vue).
 
 ```lua
 -- vtsls or ts_ls
