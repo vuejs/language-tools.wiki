@@ -67,7 +67,7 @@ local ts_ls_config = {
 }
 
 -- If you are on most recent `nvim-lspconfig`
-local vue_ls_coonfig = {}
+local vue_ls_config = {}
 -- If you are not on most recent `nvim-lspconfig` or you want to override
 local vue_ls_config = {
   on_init = function(client)
