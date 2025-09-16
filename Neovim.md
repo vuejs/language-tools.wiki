@@ -149,7 +149,6 @@ end
 
 Check out this [discussion](https://github.com/vuejs/language-tools/discussions/4495)
 
-*Currently does not work with `nvim-treesitter`'s `main` branch.*
 
 ## Vue 2 Support
 
