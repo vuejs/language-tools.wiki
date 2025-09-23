@@ -2,9 +2,16 @@ We dropped support for Vue 2 as planned in v3.1.0, see https://github.com/vuejs/
 
 Steps:
 
-1. Install the `@vue/language-server@~3.0.0` package
+1. Install the `@vue/language-server` package:
+
+   ```json
+   "devDependencies": {
+     "@vue/language-server": "~3.0.0"
+   }
+   ```
 
 2. Add the following configuration to `.vscode/settings.json`:
+
    ```json
    "vue.server.path": "node_modules/@vue/language-server"
    ```
