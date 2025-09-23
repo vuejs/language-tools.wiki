@@ -6,5 +6,5 @@ Steps:
 
 2. Add the following configuration to `.vscode/settings.json`:
    ```json
-   "vue.server.path": "node_modules/@vue/language-server/index.js"
+   "vue.server.path": "node_modules/@vue/language-server"
    ```
