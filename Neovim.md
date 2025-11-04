@@ -15,7 +15,7 @@ npm install -g @vue/language-server
 
 
 > [!IMPORTANT]
-> If you are on the recent `nvim-lspcofing`, you do **NOT** have to config `on_init`. See: https://github.com/neovim/nvim-lspconfig/pull/3943
+> If you are on the recent `nvim-lspcofig`, you do **NOT** have to config `on_init`. See: https://github.com/neovim/nvim-lspconfig/pull/3943
 
 > [!IMPORTANT]
 > `vue_ls` was renamed from `volar` in `nvim-lspconfig` and `mason`
