@@ -32,12 +32,6 @@ Specifies the Vue version. If not specified, the `vue` package version in the cu
 
 Specifies the Vue package name.
 
-## globalTypesPath <sup>`v3.0.2`</sup>
-
-- Types: `string`
-
-Path to the global types file. Manual configuration is required when `node_modules` does not exist in the environment.
-
 ## extensions
 
 - Type: `string[]`
