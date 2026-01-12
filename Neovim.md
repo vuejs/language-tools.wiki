@@ -137,6 +137,7 @@ Since 3.0.2, semantic tokens are handled on the `vue_ls` side rather than `tsser
 ```lua
 -- vtsls or ts_ls
 on_attach = function(client)
+  local existing_capabilities = client.server_capabilities
   if vim.bo.filetype == 'vue' then
     existing_capabilities.semanticTokensProvider.full = false
   else
