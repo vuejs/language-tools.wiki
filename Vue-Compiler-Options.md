@@ -1,5 +1,3 @@
-# Vue Compiler Options
-
 This document provides a comprehensive guide to the `vueCompilerOptions` available in Vue Language Tools. These options allow you to fine-tune the behavior of the Vue language server and `vue-tsc`.
 
 ## Configuration
