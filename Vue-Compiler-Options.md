@@ -18,7 +18,7 @@ You can configure these options in two ways:
     }
     ```
 
-2.  **Per-File Configuration**: Use special comments at the top of a `.vue` file to override global settings for that file.
+2.  **Per-File Configuration** <sup>v2.2.0</sup>: Use special comments at the top of a `.vue` file to override global settings for that file.
 
     ```vue
     <!-- @vue-strict-templates true -->
@@ -74,7 +74,7 @@ If you are using a custom Vue library named `my-vue-fork`.
 }
 ```
 
-#### `typesRoot`
+#### `typesRoot` <sup>v3.2.0</sup>
 
 -   **Type**: `string`
 -   **Default**: `"@vue/language-core/types"`
@@ -114,7 +114,7 @@ To treat `.story` files as Vue components.
 }
 ```
 
-#### `vitePressExtensions`
+#### `vitePressExtensions` <sup>v2.0.15</sup>
 
 -   **Type**: `string[]`
 -   **Default**: `[]`
@@ -133,7 +133,7 @@ To enable VitePress support for `.md` files.
 }
 ```
 
-#### `petiteVueExtensions`
+#### `petiteVueExtensions` <sup>v2.0.15</sup>
 
 -   **Type**: `string[]`
 -   **Default**: `[]`
@@ -171,7 +171,7 @@ A master switch for enabling all strict-checking options. When `true`, it enable
 }
 ```
 
-#### `strictVModel`
+#### `strictVModel` <sup>v3.0.0</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false` (or the value of `strictTemplates` if set)
@@ -193,7 +193,7 @@ const model = defineModel<string>();
 </template>
 ```
 
-#### `strictCssModules`
+#### `strictCssModules` <sup>v3.0.0</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -213,7 +213,7 @@ Enforces strict type checking for CSS modules. When `true`, accessing a non-exis
 </template>
 ```
 
-#### `checkUnknownProps`
+#### `checkUnknownProps` <sup>v2.2.2</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false` (or the value of `strictTemplates` if set)
@@ -233,7 +233,7 @@ defineProps<{ title: string }>();
 <MyComponent title="Hello" description="World" />
 ```
 
-#### `checkUnknownEvents`
+#### `checkUnknownEvents` <sup>v2.2.2</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false` (or the value of `strictTemplates` if set)
@@ -245,7 +245,7 @@ Warns about listening to events that are not explicitly defined in a component's
 ```vue
 <!-- MyComponent.vue -->
 <script setup lang="ts">
-defineEmits< { (e: 'change'): void } >();
+defineEmits<{ (e: 'change'): void }>();
 </script>
 
 <!-- App.vue -->
@@ -253,7 +253,7 @@ defineEmits< { (e: 'change'): void } >();
 <MyComponent @change="() => {}" @update="() => {}" />
 ```
 
-#### `checkUnknownDirectives`
+#### `checkUnknownDirectives` <sup>v2.2.2</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false` (or the value of `strictTemplates` if set)
@@ -267,7 +267,7 @@ Warns about using custom directives that are not globally or locally registered.
 <div v-my-directive></div>
 ```
 
-#### `checkUnknownComponents`
+#### `checkUnknownComponents` <sup>v2.2.2</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false` (or the value of `strictTemplates` if set)
@@ -285,7 +285,7 @@ Warns about using components that are not imported and registered.
 
 ### Type Inference
 
-#### `inferComponentDollarEl`
+#### `inferComponentDollarEl` <sup>v2.2.4</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -312,7 +312,7 @@ export default defineComponent({
 </template>
 ```
 
-#### `inferComponentDollarRefs`
+#### `inferComponentDollarRefs` <sup>v2.2.4</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -339,7 +339,7 @@ export default defineComponent({
 </template>
 ```
 
-#### `inferTemplateDollarAttrs`
+#### `inferTemplateDollarAttrs` <sup>v2.2.4</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -357,7 +357,7 @@ When `true`, `$attrs` will have proper types, allowing for autocompletion and ty
 </template>
 ```
 
-#### `inferTemplateDollarEl`
+#### `inferTemplateDollarEl` <sup>v2.2.4</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -375,7 +375,7 @@ When `true`, `$el` inside the template will be correctly typed.
 </template>
 ```
 
-#### `inferTemplateDollarRefs`
+#### `inferTemplateDollarRefs` <sup>v2.2.4</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -392,7 +392,7 @@ When `true`, `$refs.myInput` will be typed as `HTMLInputElement | undefined` in 
 </template>
 ```
 
-#### `inferTemplateDollarSlots`
+#### `inferTemplateDollarSlots` <sup>v2.2.4</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -430,7 +430,7 @@ If `true`, skips generating code for the template. This disables all template-re
 }
 ```
 
-#### `fallthroughAttributes`
+#### `fallthroughAttributes` <sup>v2.1.0</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -454,6 +454,8 @@ import Child from './Child.vue';
   <Child href="/" />
 </template>
 ```
+
+> **Warning**: Since this option analyzes a large amount of types, it may significantly reduce the performance of VLS. Use with caution.
 
 #### `dataAttributes`
 
@@ -512,7 +514,7 @@ To use a custom wrapper.
 }
 ```
 
-#### `fallthroughComponentNames`
+#### `fallthroughComponentNames` <sup>v2.2.4</sup>
 
 -   **Type**: `string[]`
 -   **Default**: `["Transition", "KeepAlive", "Teleport", "Suspense"]`
@@ -533,7 +535,7 @@ To add a custom wrapper component to the list.
 
 ### Style
 
-#### `resolveStyleImports`
+#### `resolveStyleImports` <sup>v3.0.0</sup>
 
 -   **Type**: `boolean`
 -   **Default**: `false`
@@ -542,11 +544,20 @@ When `true`, generates type imports for CSS files imported via `<style src="..."
 
 **Example**:
 
+```json
+{
+  "vueCompilerOptions": {
+    "resolveStyleImports": true
+  }
+}
+```
+
 ```vue
+<!-- With resolveStyleImports: true, types will be generated for external CSS -->
 <style src="./styles.css"></style>
 ```
 
-#### `resolveStyleClassNames`
+#### `resolveStyleClassNames` <sup>v3.0.0</sup>
 
 -   **Type**: `boolean | "scoped"`
 -   **Default**: `"scoped"`
@@ -576,17 +587,18 @@ Enables experimental support for JSX slot syntax.
 
 **Example**:
 
-```jsx
-<MyComponent>
-  <template v-slot:header>Header</template>
-  <div>Default</div>
-</MyComponent>
+```json
+{
+  "vueCompilerOptions": {
+    "jsxSlots": true
+  }
+}
 ```
 
 #### `macros`
 
 -   **Type**: `Record<string, string[]>`
--   **Default**: `{ defineProps: ['defineProps'], ... }`
+-   **Default**: `{ defineProps: ['defineProps'], defineSlots: ['defineSlots'], defineEmits: ['defineEmits'], defineExpose: ['defineExpose'], defineModel: ['defineModel'], defineOptions: ['defineOptions'], withDefaults: ['withDefaults'] }`
 
 Allows you to configure custom identifiers for Vue's script setup macros.
 
@@ -604,10 +616,10 @@ To use `myProps` as an alias for `defineProps`.
 }
 ```
 
-#### `composables`
+#### `composables` <sup>v2.2.0</sup>
 
 -   **Type**: `Record<string, string[]>`
--   **Default**: `{ useAttrs: ['useAttrs'], ... }`
+-   **Default**: `{ useAttrs: ['useAttrs'], useCssModule: ['useCssModule'], useSlots: ['useSlots'], useTemplateRef: ['useTemplateRef', 'templateRef'] }`
 
 Allows you to configure custom identifiers for built-in composables that have special type support.
 
@@ -624,6 +636,24 @@ To use `myAttrs` as an alias for `useAttrs`.
   }
 }
 ```
+
+##### `useAttrs` <sup>v2.2.2</sup>
+
+Provides type support for `useAttrs()` and `$attrs`.
+
+##### `useCssModule` <sup>v2.1.0</sup>
+
+Provides type support with `<style module="...">`.
+
+##### `useSlots` <sup>v2.2.0</sup>
+
+Provides type support for `useSlots()` and `$slots`.
+
+##### `useTemplateRef` <sup>v2.1.0</sup>
+
+Provides type support with `<Comp ref="...">`.
+
+By default, `templateRef` can also trigger this composable, making it easier to provide a consistent development experience equivalent to `useTemplateRef` for users of lower versions using [VueUse](https://vueuse.org/).
 
 ### Plugins
 
@@ -651,18 +681,19 @@ To use the Pug plugin.
 #### `experimentalModelPropName`
 
 -   **Type**: `Record<string, Record<string, boolean | Record<string, string> | Record<string, string>[]>>`
+-   **Default**: `{ '': { input: true }, value: { input: { type: 'text' }, textarea: true, select: true } }`
 
 Configures the prop and event names for `v-model` on different elements. This is an advanced option for customizing `v-model` behavior.
 
 **Example**:
 
-To make `v-model` on a `div` bind to the `content` prop and `update:content` event.
+To make `v-model` on a custom element bind to the `content` prop.
 
 ```json
 {
   "vueCompilerOptions": {
     "experimentalModelPropName": {
-      "div": {
+      "my-editor": {
         "content": true
       }
     }
