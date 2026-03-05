@@ -21,8 +21,8 @@ You can configure these options in two ways:
 2.  **Per-File Configuration** <sup>v2.2.0</sup>: Use special comments at the top of a `.vue` file to override global settings for that file.
 
     ```vue
-    <!-- @vue-strict-templates true -->
-    <!-- @vue-target 3.3 -->
+    <!-- @strictTemplates true -->
+    <!-- @target 3.3 -->
 
     <script setup>
     // ...
